@@ -1,14 +1,15 @@
 {
-  "name": "aprajita",
+  "name": "arvind",
   "version": "1.0.0",
-  "description": "this is my first project",
+  "description": "This is my 1st programm",
   "license": "ISC",
   "author": "",
   "type": "commonjs",
-  "main": "event.js",
+  "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
+  "keywords": [],
   "dependencies": {
     "express": "^5.2.1",
     "express-graphql": "^0.12.0",
@@ -16,6 +17,5 @@
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  },
-  "keywords": []
+  }
 }
